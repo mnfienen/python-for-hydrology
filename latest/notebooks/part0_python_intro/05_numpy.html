@@ -206,8 +206,8 @@
 <span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
 
 <span class="c1">#this line sets up the directory paths that we will be using</span>
-<span class="n">datapath</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="s1">&#39;data/numpy/&#39;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Data will be loaded from the following directory: &#39;</span><span class="p">,</span> <span class="n">datapath</span><span class="p">)</span>
+<span class="n">datapath</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="s1">'data/numpy/'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'Data will be loaded from the following directory: '</span><span class="p">,</span> <span class="n">datapath</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -216,7 +216,7 @@
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-Data will be loaded from the following directory:  data/numpy
+Data will be loaded from the following directory:  data\numpy
 </pre></div></div>
 </div>
 <section id="Importing-Numpy">
@@ -237,7 +237,7 @@ Data will be loaded from the following directory:  data/numpy
 </pre></div>
 </div>
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1">#To see the version of numpy that was loaded, enter the following command</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;I am running numpy version: &#39;</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">__version__</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'I am running numpy version: '</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">__version__</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -246,7 +246,7 @@ Data will be loaded from the following directory:  data/numpy
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-I am running numpy version:  2.5.2
+I am running numpy version:  2.5.5
 </pre></div></div>
 </div>
 </section>
@@ -275,8 +275,8 @@ I am running numpy version:  2.5.2
 <span class="n">a</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">lst</span><span class="p">)</span>
 
 <span class="c1">#print some information about the new array</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;The array is: &#39;</span><span class="p">,</span> <span class="n">a</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;The type of an array is: &#39;</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">a</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'The array is: '</span><span class="p">,</span> <span class="n">a</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'The type of an array is: '</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">a</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -298,7 +298,7 @@ The type of an array is:  &lt;class &#39;numpy.ndarray&#39;&gt;
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[5]:
 </pre></div>
 </div>
-<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">&#39;The number of dimensions for a: &#39;</span><span class="p">,</span> <span class="n">a</span><span class="o">.</span><span class="n">ndim</span><span class="p">)</span>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">'The number of dimensions for a: '</span><span class="p">,</span> <span class="n">a</span><span class="o">.</span><span class="n">ndim</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -314,7 +314,7 @@ The number of dimensions for a:  1
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[6]:
 </pre></div>
 </div>
-<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">&#39;The shape of a: &#39;</span><span class="p">,</span> <span class="n">a</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">'The shape of a: '</span><span class="p">,</span> <span class="n">a</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -330,7 +330,7 @@ The shape of a:  (4,)
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[7]:
 </pre></div>
 </div>
-<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">&#39;The type of data in a: &#39;</span><span class="p">,</span> <span class="n">a</span><span class="o">.</span><span class="n">dtype</span><span class="p">)</span>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">'The type of data in a: '</span><span class="p">,</span> <span class="n">a</span><span class="o">.</span><span class="n">dtype</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -355,11 +355,11 @@ The type of data in a:  int64
 <span class="n">a</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">lst1</span><span class="p">,</span> <span class="n">lst2</span><span class="p">])</span>
 
 <span class="c1">#print some information about the new array</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;The array is: &#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'The array is: '</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;The type of the array is: &#39;</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">a</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;The dimension of the array is: &#39;</span><span class="p">,</span> <span class="n">a</span><span class="o">.</span><span class="n">ndim</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;The shape of the array is: &#39;</span><span class="p">,</span> <span class="n">a</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'The type of the array is: '</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">a</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'The dimension of the array is: '</span><span class="p">,</span> <span class="n">a</span><span class="o">.</span><span class="n">ndim</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'The shape of the array is: '</span><span class="p">,</span> <span class="n">a</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -552,7 +552,7 @@ array([[ 1,  3,  5,  7],
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[15]:
 </pre></div>
 </div>
-<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">before</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">loadtxt</span><span class="p">(</span><span class="n">datapath</span> <span class="o">/</span> <span class="s1">&#39;mt_st_helens_before.dat&#39;</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">float32</span><span class="p">)</span>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">before</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">loadtxt</span><span class="p">(</span><span class="n">datapath</span> <span class="o">/</span> <span class="s1">'mt_st_helens_before.dat'</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">float32</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">before</span><span class="o">.</span><span class="n">shape</span><span class="p">,</span> <span class="n">before</span><span class="o">.</span><span class="n">dtype</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -581,7 +581,7 @@ array([[ 1,  3,  5,  7],
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-&lt;matplotlib.colorbar.Colorbar at 0x7fe46c296ba0&gt;
+&lt;matplotlib.colorbar.Colorbar at 0x1ea2900a120&gt;
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">
@@ -614,7 +614,7 @@ array([[ 1,  3,  5,  7],
 </div>
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1">#Skill Test 0.1</span>
 
-<span class="n">filename</span> <span class="o">=</span> <span class="n">datapath</span> <span class="o">/</span> <span class="s1">&#39;bottom_commented.dat&#39;</span>
+<span class="n">filename</span> <span class="o">=</span> <span class="n">datapath</span> <span class="o">/</span> <span class="s1">'bottom_commented.dat'</span>
 
 <span class="c1"># fill this in</span>
 <span class="c1">#bot2 =</span>
@@ -763,7 +763,7 @@ array([2, 4, 6, 8])
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-[&lt;matplotlib.lines.Line2D at 0x7fe46c0756a0&gt;]
+[&lt;matplotlib.lines.Line2D at 0x1ea29254ad0&gt;]
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">
@@ -802,10 +802,10 @@ array([2, 4, 6, 8])
 </pre></div>
 </div>
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1">#we can access the first value as</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;The first value is: &#39;</span><span class="p">,</span> <span class="n">a</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'The first value is: '</span><span class="p">,</span> <span class="n">a</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
 
 <span class="c1">#the last value is</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;The last value is: &#39;</span><span class="p">,</span> <span class="n">a</span><span class="p">[</span><span class="mi">9</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'The last value is: '</span><span class="p">,</span> <span class="n">a</span><span class="p">[</span><span class="mi">9</span><span class="p">])</span>
 </pre></div>
 </div>
 </div>
@@ -823,10 +823,10 @@ The last value is:  60.0
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[26]:
 </pre></div>
 </div>
-<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">&#39;The last value is: &#39;</span><span class="p">,</span> <span class="n">a</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">])</span>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">'The last value is: '</span><span class="p">,</span> <span class="n">a</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">])</span>
 
 <span class="c1">#hmm.  Does that mean?  yup.</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;The second to last value is: &#39;</span><span class="p">,</span> <span class="n">a</span><span class="p">[</span><span class="o">-</span><span class="mi">2</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'The second to last value is: '</span><span class="p">,</span> <span class="n">a</span><span class="p">[</span><span class="o">-</span><span class="mi">2</span><span class="p">])</span>
 </pre></div>
 </div>
 </div>
@@ -862,13 +862,13 @@ a[::-1] #start at the end and reverse the order
 </div>
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1">#make a fresh array with 30 values</span>
 <span class="n">a</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">30</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;a=&#39;</span><span class="p">,</span> <span class="n">a</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'a='</span><span class="p">,</span> <span class="n">a</span><span class="p">)</span>
 
 <span class="c1">#print values from the beginning up to but not including the 10th value</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;a[:10]: &#39;</span><span class="p">,</span> <span class="n">a</span><span class="p">[:</span><span class="mi">10</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'a[:10]: '</span><span class="p">,</span> <span class="n">a</span><span class="p">[:</span><span class="mi">10</span><span class="p">])</span>
 
 <span class="c1">#or print the values from position 20 to the end</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;a[20:]&#39;</span><span class="p">,</span> <span class="n">a</span><span class="p">[</span><span class="mi">20</span><span class="p">:])</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'a[20:]'</span><span class="p">,</span> <span class="n">a</span><span class="p">[</span><span class="mi">20</span><span class="p">:])</span>
 </pre></div>
 </div>
 </div>
@@ -1000,7 +1000,7 @@ array([10, 15, 20, 25])
 </div>
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">a</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">random</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;values in 2, 3, and 7 positions&#39;</span><span class="p">,</span> <span class="n">a</span><span class="p">[[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">7</span><span class="p">]])</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'values in 2, 3, and 7 positions'</span><span class="p">,</span> <span class="n">a</span><span class="p">[[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">7</span><span class="p">]])</span>
 </pre></div>
 </div>
 </div>
@@ -1009,10 +1009,9 @@ array([10, 15, 20, 25])
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-[4.93490301e-01 9.56832188e-01 8.12460345e-02 1.04092265e-03
- 1.96189388e-01 8.96056180e-01 6.14736835e-02 8.41074291e-04
- 4.84791213e-01 1.81382082e-01]
-values in 2, 3, and 7 positions [0.08124603 0.00104092 0.00084107]
+[0.47935717 0.90710406 0.09083359 0.67663894 0.72795701 0.65160727
+ 0.17228405 0.59978897 0.72790719 0.17815316]
+values in 2, 3, and 7 positions [0.09083359 0.67663894 0.59978897]
 </pre></div></div>
 </div>
 <div class="nbinput docutils container">
@@ -1022,7 +1021,7 @@ values in 2, 3, and 7 positions [0.08124603 0.00104092 0.00084107]
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1">#this also works for multi dimensions</span>
 <span class="n">icoord</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
 <span class="n">jcoord</span> <span class="o">=</span> <span class="n">icoord</span>
-<span class="n">a</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">((</span><span class="mi">10</span><span class="p">,</span> <span class="mi">10</span><span class="p">),</span> <span class="n">dtype</span><span class="o">=</span><span class="s1">&#39;int&#39;</span><span class="p">)</span>
+<span class="n">a</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">((</span><span class="mi">10</span><span class="p">,</span> <span class="mi">10</span><span class="p">),</span> <span class="n">dtype</span><span class="o">=</span><span class="s1">'int'</span><span class="p">)</span>
 <span class="n">a</span><span class="p">[</span><span class="n">icoord</span><span class="p">,</span> <span class="n">jcoord</span><span class="p">]</span> <span class="o">=</span> <span class="mi">1</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>  <span class="c1">#hey, its the identity matrix!</span>
 
@@ -1199,7 +1198,7 @@ array([[ nan,  nan,  nan, ...,  nan,  nan,  nan],
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-&lt;matplotlib.image.AxesImage at 0x7fe46c0ebed0&gt;
+&lt;matplotlib.image.AxesImage at 0x1ea292bb890&gt;
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">
@@ -1332,10 +1331,10 @@ array([[False,  True,  True,  True,  True],
 <div class="output_area docutils container">
 <div class="highlight"><pre>
 array([[False, False, False, False, False],
-       [False, False, False,  True, False],
-       [ True,  True,  True,  True,  True],
-       [False, False, False, False, False],
-       [ True, False,  True, False, False]])
+       [False, False,  True, False, False],
+       [False,  True,  True, False, False],
+       [False, False, False, False,  True],
+       [False, False, False, False, False]])
 </pre></div></div>
 </div>
 <div class="nbinput docutils container">
@@ -1352,18 +1351,18 @@ array([[False, False, False, False, False],
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-array([[False, False, False, False,  True],
-       [False,  True, False, False, False],
+array([[ True, False, False, False,  True],
+       [False,  True, False,  True,  True],
        [False, False, False, False, False],
-       [ True,  True,  True,  True,  True],
-       [False,  True, False, False, False]])
+       [ True, False,  True,  True, False],
+       [ True,  True,  True, False,  True]])
 </pre></div></div>
 </div>
 <div class="nbinput docutils container">
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[50]:
 </pre></div>
 </div>
-<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">little</span> <span class="o">&amp;</span> <span class="n">big</span> <span class="c1"># can&#39;t be both, right?</span>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">little</span> <span class="o">&amp;</span> <span class="n">big</span> <span class="c1"># can't be both, right?</span>
 </pre></div>
 </div>
 </div>
@@ -1394,11 +1393,11 @@ array([[False, False, False, False, False],
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-array([[False, False, False, False,  True],
-       [False,  True, False,  True, False],
-       [ True,  True,  True,  True,  True],
-       [ True,  True,  True,  True,  True],
-       [ True,  True,  True, False, False]])
+array([[ True, False, False, False,  True],
+       [False,  True,  True,  True,  True],
+       [False,  True,  True, False, False],
+       [ True, False,  True,  True,  True],
+       [ True,  True,  True, False,  True]])
 </pre></div></div>
 </div>
 <div class="nbinput docutils container">
@@ -1416,11 +1415,11 @@ array([[False, False, False, False,  True],
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-array([[0.58966725, 0.23664318, 0.39182367, 0.33445919, 0.        ],
-       [0.28634737, 0.        , 0.38567106, 0.        , 0.48383747],
-       [0.        , 0.        , 0.        , 0.        , 0.        ],
-       [0.        , 0.        , 0.        , 0.        , 0.        ],
-       [0.        , 0.        , 0.        , 0.37770481, 0.2937496 ]])
+array([[0.        , 0.41444507, 0.26216626, 0.5810982 , 0.        ],
+       [0.41829424, 0.        , 0.        , 0.        , 0.        ],
+       [0.35688516, 0.        , 0.        , 0.30662786, 0.5631287 ],
+       [0.        , 0.59903128, 0.        , 0.        , 0.        ],
+       [0.        , 0.        , 0.        , 0.40975785, 0.        ]])
 </pre></div></div>
 </div>
 <blockquote>
@@ -1441,11 +1440,11 @@ array([[0.58966725, 0.23664318, 0.39182367, 0.33445919, 0.        ],
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-array([[0.58966725, 0.23664318, 9.        , 9.        , 0.        ],
-       [0.28634737, 0.        , 9.        , 0.        , 9.        ],
-       [0.        , 0.        , 0.        , 0.        , 0.        ],
-       [0.        , 0.        , 0.        , 0.        , 0.        ],
-       [0.        , 0.        , 0.        , 9.        , 0.2937496 ]])
+array([[0.        , 9.        , 0.26216626, 0.5810982 , 0.        ],
+       [9.        , 0.        , 0.        , 0.        , 0.        ],
+       [9.        , 0.        , 0.        , 9.        , 0.5631287 ],
+       [0.        , 0.59903128, 0.        , 0.        , 0.        ],
+       [0.        , 0.        , 0.        , 9.        , 0.        ]])
 </pre></div></div>
 </div>
 </section>
@@ -1466,9 +1465,9 @@ array([[0.58966725, 0.23664318, 9.        , 9.        , 0.        ],
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-array([[0.32848017, 0.99228987, 0.17092631],
-       [0.08394652, 0.98939009, 0.0610516 ],
-       [0.54557575, 0.77613221, 0.45508509]])
+array([[0.67117193, 0.56105532, 0.13115767],
+       [0.39421713, 0.28424381, 0.35503745],
+       [0.90403522, 0.61624154, 0.88842062]])
 </pre></div></div>
 </div>
 <div class="nbinput docutils container">
@@ -1486,7 +1485,7 @@ array([[0.32848017, 0.99228987, 0.17092631],
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-(array([0, 0, 1, 1, 2]), array([0, 2, 0, 2, 2]))
+(array([0, 1, 1, 1]), array([2, 0, 1, 2]))
 </pre></div></div>
 </div>
 <div class="nbinput docutils container">
@@ -1503,9 +1502,9 @@ array([[0.32848017, 0.99228987, 0.17092631],
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-array([[0.32848017, 0.99228987, 0.17092631],
-       [0.08394652, 0.98939009, 0.0610516 ],
-       [0.54557575, 0.77613221, 0.45508509]])
+array([[0.67117193, 0.56105532, 0.13115767],
+       [0.39421713, 0.28424381, 0.35503745],
+       [0.90403522, 0.61624154, 0.88842062]])
 </pre></div></div>
 </div>
 <div class="nbinput docutils container">
@@ -1522,7 +1521,7 @@ array([[0.32848017, 0.99228987, 0.17092631],
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-array([0.32848017, 0.17092631, 0.08394652, 0.0610516 , 0.45508509])
+array([0.13115767, 0.39421713, 0.28424381, 0.35503745])
 </pre></div></div>
 </div>
 <section id="TEST-YOUR-SKILLS-#1">
@@ -1538,8 +1537,8 @@ array([0.32848017, 0.17092631, 0.08394652, 0.0610516 , 0.45508509])
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[58]:
 </pre></div>
 </div>
-<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">before_file</span> <span class="o">=</span> <span class="n">datapath</span> <span class="o">/</span> <span class="s1">&#39;mt_st_helens_before.dat&#39;</span>
-<span class="n">after_file</span> <span class="o">=</span> <span class="n">datapath</span> <span class="o">/</span> <span class="s1">&#39;mt_st_helens_after.dat&#39;</span>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">before_file</span> <span class="o">=</span> <span class="n">datapath</span> <span class="o">/</span> <span class="s1">'mt_st_helens_before.dat'</span>
+<span class="n">after_file</span> <span class="o">=</span> <span class="n">datapath</span> <span class="o">/</span> <span class="s1">'mt_st_helens_after.dat'</span>
 </pre></div>
 </div>
 </div>
@@ -1618,9 +1617,9 @@ array([0.32848017, 0.17092631, 0.08394652, 0.0610516 , 0.45508509])
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-array([[0.32848017, 0.99228987, 0.17092631],
-       [0.08394652, 0.98939009, 0.0610516 ],
-       [0.54557575, 0.77613221, 0.45508509]])
+array([[0.67117193, 0.56105532, 0.13115767],
+       [0.39421713, 0.28424381, 0.35503745],
+       [0.90403522, 0.61624154, 0.88842062]])
 </pre></div></div>
 </div>
 <div class="nbinput nblast docutils container">
@@ -1646,8 +1645,8 @@ array([[0.32848017, 0.99228987, 0.17092631],
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-array([[ 0.32848017,  0.99228987],
-       [ 0.08394652, 10.        ]])
+array([[ 0.67117193,  0.56105532],
+       [ 0.39421713, 10.        ]])
 </pre></div></div>
 </div>
 <div class="nbinput docutils container">
@@ -1664,9 +1663,9 @@ array([[ 0.32848017,  0.99228987],
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-array([[ 0.32848017,  0.99228987,  0.17092631],
-       [ 0.08394652, 10.        ,  0.0610516 ],
-       [ 0.54557575,  0.77613221,  0.45508509]])
+array([[ 0.67117193,  0.56105532,  0.13115767],
+       [ 0.39421713, 10.        ,  0.35503745],
+       [ 0.90403522,  0.61624154,  0.88842062]])
 </pre></div></div>
 </div>
 </section>
@@ -1689,7 +1688,7 @@ array([[ 0.32848017,  0.99228987,  0.17092631],
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-(140619045430896, 140618385553040)
+(2105224892784, 2105225264176)
 </pre></div></div>
 </div>
 </section>
@@ -1710,7 +1709,7 @@ array([[ 0.32848017,  0.99228987,  0.17092631],
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-(140619042285360, 140619042285360)
+(2105225365680, 2105225365680)
 </pre></div></div>
 </div>
 <div class="nbinput docutils container">
@@ -1727,7 +1726,7 @@ array([[ 0.32848017,  0.99228987,  0.17092631],
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-(140619042286448, 140619042286448)
+(2105225365872, 2105225365872)
 </pre></div></div>
 </div>
 <p><strong>Array and Boolean indexing returns a copy</strong>. Operations on the copy do not affect the original array.</p>
@@ -1763,7 +1762,8 @@ array([[ 0.32848017,  0.99228987,  0.17092631],
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-array([ 0.99228987, 10.        ,  0.54557575,  0.77613221,  0.45508509])
+array([ 0.67117193,  0.56105532, 10.        ,  0.90403522,  0.61624154,
+        0.88842062])
 </pre></div></div>
 </div>
 <div class="nbinput docutils container">
@@ -1781,7 +1781,8 @@ array([ 0.99228987, 10.        ,  0.54557575,  0.77613221,  0.45508509])
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-array([ 0.99228987, 20.        ,  0.54557575,  0.77613221,  0.45508509])
+array([ 0.67117193, 20.        , 10.        ,  0.90403522,  0.61624154,
+        0.88842062])
 </pre></div></div>
 </div>
 <div class="nbinput docutils container">
@@ -1798,9 +1799,9 @@ array([ 0.99228987, 20.        ,  0.54557575,  0.77613221,  0.45508509])
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-array([[ 0.32848017,  0.99228987,  0.17092631],
-       [ 0.08394652, 10.        ,  0.0610516 ],
-       [ 0.54557575,  0.77613221,  0.45508509]])
+array([[ 0.67117193,  0.56105532,  0.13115767],
+       [ 0.39421713, 10.        ,  0.35503745],
+       [ 0.90403522,  0.61624154,  0.88842062]])
 </pre></div></div>
 </div>
 </section>
@@ -1820,7 +1821,7 @@ array([[ 0.32848017,  0.99228987,  0.17092631],
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-(140619045430896, 140618385539312)
+(2105224892784, 2105223614064)
 </pre></div></div>
 </div>
 <div class="nbinput docutils container">
@@ -1837,7 +1838,7 @@ array([[ 0.32848017,  0.99228987,  0.17092631],
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-(140618385550448, 140619042285104)
+(2105224335824, 2105225366096)
 </pre></div></div>
 </div>
 <section id="Reshaping-and-Stacking-Arrays">
@@ -1856,9 +1857,9 @@ array([[ 0.32848017,  0.99228987,  0.17092631],
 </pre></div>
 </div>
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">a</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">9</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;a: &#39;</span><span class="p">,</span> <span class="n">a</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'a: '</span><span class="p">,</span> <span class="n">a</span><span class="p">)</span>
 <span class="n">b</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">reshape</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span><span class="mi">3</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;b: &#39;</span><span class="p">,</span> <span class="n">b</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'b: '</span><span class="p">,</span> <span class="n">b</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1988,7 +1989,7 @@ array([[  0,   1,   2],
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-(140619042284272, 140619042284272, 140619042284272)
+(2105225366608, 2105225366608, 2105225366608)
 </pre></div></div>
 </div>
 <section id="hstack-and-vstack">
@@ -2003,7 +2004,7 @@ array([[  0,   1,   2],
 <span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
 <span class="n">b</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">vstack</span><span class="p">((</span><span class="n">a</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">])))</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">b</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;The shape of b is &#39;</span><span class="p">,</span> <span class="n">b</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'The shape of b is '</span><span class="p">,</span> <span class="n">b</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -2188,7 +2189,7 @@ array([0., 4., 0., 0., 0., 0., 0., 0., 0., 2., 2., 2.])
 </div>
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1">#create a 10 by 10 array</span>
 <span class="n">a</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">100</span><span class="p">)</span><span class="o">.</span><span class="n">reshape</span><span class="p">((</span><span class="mi">10</span><span class="p">,</span><span class="mi">10</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;a:</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">,</span> <span class="n">a</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'a:</span><span class="se">\n</span><span class="s1">'</span><span class="p">,</span> <span class="n">a</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -2214,7 +2215,7 @@ a:
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[87]:
 </pre></div>
 </div>
-<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">&#39;mask array for a == 1:</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">,</span> <span class="n">a</span><span class="p">[:,</span> <span class="p">:]</span> <span class="o">==</span> <span class="mi">1</span><span class="p">)</span>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">'mask array for a == 1:</span><span class="se">\n</span><span class="s1">'</span><span class="p">,</span> <span class="n">a</span><span class="p">[:,</span> <span class="p">:]</span> <span class="o">==</span> <span class="mi">1</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -2324,7 +2325,7 @@ mask array for a == 1:
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-&lt;matplotlib.image.AxesImage at 0x7fe444ef16d0&gt;
+&lt;matplotlib.image.AxesImage at 0x1ea29380910&gt;
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">
@@ -2367,7 +2368,7 @@ mask array for a == 1:
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-&lt;matplotlib.image.AxesImage at 0x7fe444f3e990&gt;
+&lt;matplotlib.image.AxesImage at 0x1ea293d9bd0&gt;
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">
@@ -2395,7 +2396,7 @@ mask array for a == 1:
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-&lt;matplotlib.image.AxesImage at 0x7fe439cb3c50&gt;
+&lt;matplotlib.image.AxesImage at 0x1ea29426e90&gt;
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">
@@ -2408,7 +2409,7 @@ mask array for a == 1:
 <section id="Record-Arrays">
 <h3>Record Arrays<a class="headerlink" href="#Record-Arrays" title="Link to this heading"></a></h3>
 <p>Record arrays, also known as structured arrays, are a great way to store columns of data that have different types. They can be created by specifying a dtype that defines the columns. For example:</p>
-<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>dtype=[(&#39;x&#39;, int), (&#39;y&#39;, float), (&#39;z&#39;, int)])
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>dtype=[('x', int), ('y', float), ('z', int)])
 </pre></div>
 </div>
 <p>Now, let’s use this dtype to create an array with ones in it.</p>
@@ -2416,7 +2417,7 @@ mask array for a == 1:
 <div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[93]:
 </pre></div>
 </div>
-<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">dtype</span><span class="o">=</span><span class="p">[(</span><span class="s1">&#39;x&#39;</span><span class="p">,</span> <span class="nb">int</span><span class="p">),</span> <span class="p">(</span><span class="s1">&#39;y&#39;</span><span class="p">,</span> <span class="nb">float</span><span class="p">),</span> <span class="p">(</span><span class="s1">&#39;z&#39;</span><span class="p">,</span> <span class="nb">int</span><span class="p">)]</span>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">dtype</span><span class="o">=</span><span class="p">[(</span><span class="s1">'x'</span><span class="p">,</span> <span class="nb">int</span><span class="p">),</span> <span class="p">(</span><span class="s1">'y'</span><span class="p">,</span> <span class="nb">float</span><span class="p">),</span> <span class="p">(</span><span class="s1">'z'</span><span class="p">,</span> <span class="nb">int</span><span class="p">)]</span>
 <span class="n">a</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">ones</span><span class="p">(</span> <span class="p">(</span><span class="mi">10</span><span class="p">),</span> <span class="n">dtype</span><span class="o">=</span><span class="n">dtype</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
 </pre></div>
@@ -2436,9 +2437,9 @@ mask array for a == 1:
 </pre></div>
 </div>
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1">#we can access each column by using the column names</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="p">[</span><span class="s1">&#39;x&#39;</span><span class="p">])</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="p">[</span><span class="s1">&#39;y&#39;</span><span class="p">])</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="p">[</span><span class="s1">&#39;z&#39;</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="p">[</span><span class="s1">'x'</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="p">[</span><span class="s1">'y'</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="p">[</span><span class="s1">'z'</span><span class="p">])</span>
 </pre></div>
 </div>
 </div>
@@ -2479,9 +2480,9 @@ mask array for a == 1:
 </pre></div>
 </div>
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1">#to add a column, use vstack!</span>
-<span class="n">dt</span> <span class="o">=</span> <span class="p">[(</span><span class="s1">&#39;name&#39;</span><span class="p">,</span> <span class="s1">&#39;S15&#39;</span><span class="p">)]</span>
+<span class="n">dt</span> <span class="o">=</span> <span class="p">[(</span><span class="s1">'name'</span><span class="p">,</span> <span class="s1">'S15'</span><span class="p">)]</span>
 <span class="n">string_column</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">empty</span><span class="p">((</span><span class="mi">10</span><span class="p">),</span> <span class="n">dtype</span><span class="o">=</span><span class="n">dt</span><span class="p">)</span><span class="o">.</span><span class="n">view</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">recarray</span><span class="p">)</span>
-<span class="n">string_column</span><span class="o">.</span><span class="n">name</span> <span class="o">=</span> <span class="s1">&#39;text string&#39;</span>
+<span class="n">string_column</span><span class="o">.</span><span class="n">name</span> <span class="o">=</span> <span class="s1">'text string'</span>
 
 <span class="c1">#we can use a merge_arrays function to add a column</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">numpy.lib.recfunctions</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">rfn</span>
@@ -2489,8 +2490,8 @@ mask array for a == 1:
 
 <span class="c1">#we need to convert b to a recarray to access individual columns as before</span>
 <span class="n">b</span> <span class="o">=</span> <span class="n">b</span><span class="o">.</span><span class="n">view</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">recarray</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Now we have appended string_column to a: </span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">,</span> <span class="n">b</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;b is of shape: &#39;</span><span class="p">,</span> <span class="n">b</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'Now we have appended string_column to a: </span><span class="se">\n</span><span class="s1">'</span><span class="p">,</span> <span class="n">b</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'b is of shape: '</span><span class="p">,</span> <span class="n">b</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">b</span><span class="o">.</span><span class="n">dtype</span><span class="o">.</span><span class="n">names</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -2535,23 +2536,23 @@ b is of shape:  (10,)
 </pre></div>
 </div>
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1">#specify the file name</span>
-<span class="n">fname</span> <span class="o">=</span> <span class="n">datapath</span> <span class="o">/</span> <span class="s1">&#39;ahf.csv&#39;</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Data will be loaded from: &#39;</span><span class="p">,</span> <span class="n">fname</span><span class="p">)</span>
+<span class="n">fname</span> <span class="o">=</span> <span class="n">datapath</span> <span class="o">/</span> <span class="s1">'ahf.csv'</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'Data will be loaded from: '</span><span class="p">,</span> <span class="n">fname</span><span class="p">)</span>
 
 <span class="c1">#load the array</span>
-<span class="n">a</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">genfromtxt</span><span class="p">(</span><span class="n">fname</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">names</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">delimiter</span><span class="o">=</span><span class="s1">&#39;,&#39;</span><span class="p">)</span>
+<span class="n">a</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">genfromtxt</span><span class="p">(</span><span class="n">fname</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">names</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">delimiter</span><span class="o">=</span><span class="s1">','</span><span class="p">)</span>
 
 <span class="c1">#print information about the array</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;dypte contains the column information: &#39;</span><span class="p">,</span> <span class="n">a</span><span class="o">.</span><span class="n">dtype</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'dypte contains the column information: '</span><span class="p">,</span> <span class="n">a</span><span class="o">.</span><span class="n">dtype</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">()</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;this is the array: &#39;</span><span class="p">,</span> <span class="n">a</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'this is the array: '</span><span class="p">,</span> <span class="n">a</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">()</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;this is just the column names: &#39;</span><span class="p">,</span> <span class="n">a</span><span class="o">.</span><span class="n">dtype</span><span class="o">.</span><span class="n">names</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'this is just the column names: '</span><span class="p">,</span> <span class="n">a</span><span class="o">.</span><span class="n">dtype</span><span class="o">.</span><span class="n">names</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">()</span>
 
 <span class="c1">#now we can create scatter plot of the points very easily using the plt.scatter command</span>
 <span class="c1">#the nice thing here is that we access the array columns directly using the column names</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">a</span><span class="p">[</span><span class="s1">&#39;X_UTM&#39;</span><span class="p">],</span> <span class="n">a</span><span class="p">[</span><span class="s1">&#39;Y_UTM&#39;</span><span class="p">],</span> <span class="n">c</span><span class="o">=</span><span class="n">a</span><span class="p">[</span><span class="s1">&#39;ELEV_M&#39;</span><span class="p">],</span> <span class="n">s</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">a</span><span class="p">[</span><span class="s1">'X_UTM'</span><span class="p">],</span> <span class="n">a</span><span class="p">[</span><span class="s1">'Y_UTM'</span><span class="p">],</span> <span class="n">c</span><span class="o">=</span><span class="n">a</span><span class="p">[</span><span class="s1">'ELEV_M'</span><span class="p">],</span> <span class="n">s</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -2560,7 +2561,7 @@ b is of shape:  (10,)
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-Data will be loaded from:  data/numpy/ahf.csv
+Data will be loaded from:  data\numpy\ahf.csv
 dypte contains the column information:  [(&#39;ID&#39;, &#39;&lt;i8&#39;), (&#39;X_UTM&#39;, &#39;&lt;f8&#39;), (&#39;Y_UTM&#39;, &#39;&lt;f8&#39;), (&#39;ELEV_M&#39;, &#39;&lt;f8&#39;), (&#39;QUAD_NAME&#39;, &#39;&lt;U15&#39;), (&#39;VEG_FS&#39;, &#39;&lt;U18&#39;), (&#39;SUR_METHOD&#39;, &#39;&lt;U3&#39;), (&#39;SUR_INFO&#39;, &#39;&lt;U20&#39;), (&#39;SUR_FILE&#39;, &#39;&lt;U12&#39;)]
 
 this is the array:  [(   1, 525705.77, 2951410.9 , 4.87, &#39;Belle Glade&#39;, &#39;Broadleaf Emergent&#39;, &#39;AHF&#39;, &#39;BE33A26506 20061004Y&#39;, &#39;BE061004.PUB&#39;)
@@ -2581,7 +2582,7 @@ this is just the column names:  (&#39;ID&#39;, &#39;X_UTM&#39;, &#39;Y_UTM&#39;,
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-&lt;matplotlib.collections.PathCollection at 0x7fe439d0fb60&gt;
+&lt;matplotlib.collections.PathCollection at 0x1ea2947b0e0&gt;
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">
@@ -2602,13 +2603,13 @@ this is just the column names:  (&#39;ID&#39;, &#39;X_UTM&#39;, &#39;Y_UTM&#39;,
 </div>
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># This is a little goodie that you might need one day.</span>
 <span class="k">def</span><span class="w"> </span><span class="nf">readarray</span><span class="p">(</span><span class="n">fname</span><span class="p">,</span> <span class="n">nrow</span><span class="p">,</span> <span class="n">ncol</span><span class="p">):</span>
-    <span class="n">f</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="n">fname</span><span class="p">,</span> <span class="s1">&#39;r&#39;</span><span class="p">)</span>
+    <span class="n">f</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="n">fname</span><span class="p">,</span> <span class="s1">'r'</span><span class="p">)</span>
     <span class="n">arraylist</span> <span class="o">=</span> <span class="p">[]</span>
     <span class="k">for</span> <span class="n">line</span> <span class="ow">in</span> <span class="n">f</span><span class="p">:</span>
         <span class="n">linelist</span> <span class="o">=</span> <span class="n">line</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span><span class="o">.</span><span class="n">split</span><span class="p">()</span>
         <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">linelist</span><span class="p">:</span>
             <span class="n">dtype</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">int</span>
-            <span class="k">if</span> <span class="s1">&#39;.&#39;</span> <span class="ow">in</span> <span class="n">v</span><span class="p">:</span>
+            <span class="k">if</span> <span class="s1">'.'</span> <span class="ow">in</span> <span class="n">v</span><span class="p">:</span>
                 <span class="n">dtype</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">float</span>
             <span class="n">arraylist</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">dtype</span><span class="p">(</span><span class="n">v</span><span class="p">))</span>
     <span class="n">f</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
@@ -2645,12 +2646,12 @@ this is just the column names:  (&#39;ID&#39;, &#39;X_UTM&#39;, &#39;Y_UTM&#39;,
 </pre></div>
 </div>
 <div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># answer for earlier sk test</span>
-<span class="n">dt</span><span class="o">=</span><span class="p">[(</span><span class="s1">&#39;col1&#39;</span><span class="p">,</span> <span class="nb">int</span><span class="p">),</span> <span class="p">(</span><span class="s1">&#39;col2&#39;</span><span class="p">,</span> <span class="s1">&#39;S10&#39;</span><span class="p">),</span> <span class="p">(</span><span class="s1">&#39;col3&#39;</span><span class="p">,</span> <span class="nb">float</span><span class="p">),</span> <span class="p">(</span><span class="s1">&#39;col4&#39;</span><span class="p">,</span> <span class="s1">&#39;S20&#39;</span><span class="p">)]</span>
+<span class="n">dt</span><span class="o">=</span><span class="p">[(</span><span class="s1">'col1'</span><span class="p">,</span> <span class="nb">int</span><span class="p">),</span> <span class="p">(</span><span class="s1">'col2'</span><span class="p">,</span> <span class="s1">'S10'</span><span class="p">),</span> <span class="p">(</span><span class="s1">'col3'</span><span class="p">,</span> <span class="nb">float</span><span class="p">),</span> <span class="p">(</span><span class="s1">'col4'</span><span class="p">,</span> <span class="s1">'S20'</span><span class="p">)]</span>
 <span class="n">myrecarray</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">((</span><span class="mi">100</span><span class="p">),</span> <span class="n">dtype</span><span class="o">=</span><span class="n">dt</span><span class="p">)</span><span class="o">.</span><span class="n">view</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">recarray</span><span class="p">)</span>
 <span class="n">myrecarray</span><span class="o">.</span><span class="n">col1</span><span class="p">[:]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">99</span><span class="p">,</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">)</span>
-<span class="n">myrecarray</span><span class="o">.</span><span class="n">col2</span><span class="p">[:]</span> <span class="o">=</span> <span class="s1">&#39;row &#39;</span>
+<span class="n">myrecarray</span><span class="o">.</span><span class="n">col2</span><span class="p">[:]</span> <span class="o">=</span> <span class="s1">'row '</span>
 <span class="n">myrecarray</span><span class="o">.</span><span class="n">col3</span><span class="p">[:]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">random</span><span class="p">((</span><span class="mi">100</span><span class="p">))</span>
-<span class="n">myrecarray</span><span class="o">.</span><span class="n">col4</span><span class="p">[:]</span> <span class="o">=</span> <span class="s1">&#39;cdl&#39;</span>
+<span class="n">myrecarray</span><span class="o">.</span><span class="n">col4</span><span class="p">[:]</span> <span class="o">=</span> <span class="s1">'cdl'</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">myrecarray</span><span class="o">.</span><span class="n">dtype</span><span class="o">.</span><span class="n">names</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">myrecarray</span><span class="p">)</span>
 </pre></div>
@@ -2662,56 +2663,56 @@ this is just the column names:  (&#39;ID&#39;, &#39;X_UTM&#39;, &#39;Y_UTM&#39;,
 <div class="output_area docutils container">
 <div class="highlight"><pre>
 (&#39;col1&#39;, &#39;col2&#39;, &#39;col3&#39;, &#39;col4&#39;)
-[(99, b&#39;row &#39;, 0.36658994, b&#39;cdl&#39;) (98, b&#39;row &#39;, 0.65021713, b&#39;cdl&#39;)
- (97, b&#39;row &#39;, 0.99450646, b&#39;cdl&#39;) (96, b&#39;row &#39;, 0.36974445, b&#39;cdl&#39;)
- (95, b&#39;row &#39;, 0.32330249, b&#39;cdl&#39;) (94, b&#39;row &#39;, 0.58010842, b&#39;cdl&#39;)
- (93, b&#39;row &#39;, 0.42309993, b&#39;cdl&#39;) (92, b&#39;row &#39;, 0.01176248, b&#39;cdl&#39;)
- (91, b&#39;row &#39;, 0.08985947, b&#39;cdl&#39;) (90, b&#39;row &#39;, 0.47432605, b&#39;cdl&#39;)
- (89, b&#39;row &#39;, 0.11678563, b&#39;cdl&#39;) (88, b&#39;row &#39;, 0.29206184, b&#39;cdl&#39;)
- (87, b&#39;row &#39;, 0.29315076, b&#39;cdl&#39;) (86, b&#39;row &#39;, 0.02654336, b&#39;cdl&#39;)
- (85, b&#39;row &#39;, 0.85197904, b&#39;cdl&#39;) (84, b&#39;row &#39;, 0.61263556, b&#39;cdl&#39;)
- (83, b&#39;row &#39;, 0.0173912 , b&#39;cdl&#39;) (82, b&#39;row &#39;, 0.82484189, b&#39;cdl&#39;)
- (81, b&#39;row &#39;, 0.25199497, b&#39;cdl&#39;) (80, b&#39;row &#39;, 0.91069534, b&#39;cdl&#39;)
- (79, b&#39;row &#39;, 0.97239933, b&#39;cdl&#39;) (78, b&#39;row &#39;, 0.94452369, b&#39;cdl&#39;)
- (77, b&#39;row &#39;, 0.91499218, b&#39;cdl&#39;) (76, b&#39;row &#39;, 0.56333485, b&#39;cdl&#39;)
- (75, b&#39;row &#39;, 0.51365384, b&#39;cdl&#39;) (74, b&#39;row &#39;, 0.47971063, b&#39;cdl&#39;)
- (73, b&#39;row &#39;, 0.63771533, b&#39;cdl&#39;) (72, b&#39;row &#39;, 0.76328657, b&#39;cdl&#39;)
- (71, b&#39;row &#39;, 0.09228357, b&#39;cdl&#39;) (70, b&#39;row &#39;, 0.87883729, b&#39;cdl&#39;)
- (69, b&#39;row &#39;, 0.42891106, b&#39;cdl&#39;) (68, b&#39;row &#39;, 0.79798248, b&#39;cdl&#39;)
- (67, b&#39;row &#39;, 0.3059632 , b&#39;cdl&#39;) (66, b&#39;row &#39;, 0.79158903, b&#39;cdl&#39;)
- (65, b&#39;row &#39;, 0.36220247, b&#39;cdl&#39;) (64, b&#39;row &#39;, 0.81714502, b&#39;cdl&#39;)
- (63, b&#39;row &#39;, 0.08893348, b&#39;cdl&#39;) (62, b&#39;row &#39;, 0.4004608 , b&#39;cdl&#39;)
- (61, b&#39;row &#39;, 0.249001  , b&#39;cdl&#39;) (60, b&#39;row &#39;, 0.40502385, b&#39;cdl&#39;)
- (59, b&#39;row &#39;, 0.99684945, b&#39;cdl&#39;) (58, b&#39;row &#39;, 0.5713727 , b&#39;cdl&#39;)
- (57, b&#39;row &#39;, 0.0364341 , b&#39;cdl&#39;) (56, b&#39;row &#39;, 0.07516037, b&#39;cdl&#39;)
- (55, b&#39;row &#39;, 0.11283577, b&#39;cdl&#39;) (54, b&#39;row &#39;, 0.59538115, b&#39;cdl&#39;)
- (53, b&#39;row &#39;, 0.56660022, b&#39;cdl&#39;) (52, b&#39;row &#39;, 0.19677704, b&#39;cdl&#39;)
- (51, b&#39;row &#39;, 0.56174989, b&#39;cdl&#39;) (50, b&#39;row &#39;, 0.16659956, b&#39;cdl&#39;)
- (49, b&#39;row &#39;, 0.567245  , b&#39;cdl&#39;) (48, b&#39;row &#39;, 0.95918783, b&#39;cdl&#39;)
- (47, b&#39;row &#39;, 0.32947496, b&#39;cdl&#39;) (46, b&#39;row &#39;, 0.54658434, b&#39;cdl&#39;)
- (45, b&#39;row &#39;, 0.2803494 , b&#39;cdl&#39;) (44, b&#39;row &#39;, 0.85313615, b&#39;cdl&#39;)
- (43, b&#39;row &#39;, 0.51961332, b&#39;cdl&#39;) (42, b&#39;row &#39;, 0.57446833, b&#39;cdl&#39;)
- (41, b&#39;row &#39;, 0.01446811, b&#39;cdl&#39;) (40, b&#39;row &#39;, 0.78046903, b&#39;cdl&#39;)
- (39, b&#39;row &#39;, 0.57141488, b&#39;cdl&#39;) (38, b&#39;row &#39;, 0.1044129 , b&#39;cdl&#39;)
- (37, b&#39;row &#39;, 0.78593243, b&#39;cdl&#39;) (36, b&#39;row &#39;, 0.62969237, b&#39;cdl&#39;)
- (35, b&#39;row &#39;, 0.11374705, b&#39;cdl&#39;) (34, b&#39;row &#39;, 0.78105359, b&#39;cdl&#39;)
- (33, b&#39;row &#39;, 0.41755705, b&#39;cdl&#39;) (32, b&#39;row &#39;, 0.78589358, b&#39;cdl&#39;)
- (31, b&#39;row &#39;, 0.05568127, b&#39;cdl&#39;) (30, b&#39;row &#39;, 0.81814678, b&#39;cdl&#39;)
- (29, b&#39;row &#39;, 0.01677902, b&#39;cdl&#39;) (28, b&#39;row &#39;, 0.46524651, b&#39;cdl&#39;)
- (27, b&#39;row &#39;, 0.48588717, b&#39;cdl&#39;) (26, b&#39;row &#39;, 0.48892289, b&#39;cdl&#39;)
- (25, b&#39;row &#39;, 0.00885804, b&#39;cdl&#39;) (24, b&#39;row &#39;, 0.63666757, b&#39;cdl&#39;)
- (23, b&#39;row &#39;, 0.20655577, b&#39;cdl&#39;) (22, b&#39;row &#39;, 0.18837758, b&#39;cdl&#39;)
- (21, b&#39;row &#39;, 0.1083041 , b&#39;cdl&#39;) (20, b&#39;row &#39;, 0.64856094, b&#39;cdl&#39;)
- (19, b&#39;row &#39;, 0.2638959 , b&#39;cdl&#39;) (18, b&#39;row &#39;, 0.02922604, b&#39;cdl&#39;)
- (17, b&#39;row &#39;, 0.18266719, b&#39;cdl&#39;) (16, b&#39;row &#39;, 0.05424277, b&#39;cdl&#39;)
- (15, b&#39;row &#39;, 0.09549142, b&#39;cdl&#39;) (14, b&#39;row &#39;, 0.62073192, b&#39;cdl&#39;)
- (13, b&#39;row &#39;, 0.03685083, b&#39;cdl&#39;) (12, b&#39;row &#39;, 0.81572711, b&#39;cdl&#39;)
- (11, b&#39;row &#39;, 0.00371566, b&#39;cdl&#39;) (10, b&#39;row &#39;, 0.89108904, b&#39;cdl&#39;)
- ( 9, b&#39;row &#39;, 0.39325891, b&#39;cdl&#39;) ( 8, b&#39;row &#39;, 0.59676585, b&#39;cdl&#39;)
- ( 7, b&#39;row &#39;, 0.46761221, b&#39;cdl&#39;) ( 6, b&#39;row &#39;, 0.72268639, b&#39;cdl&#39;)
- ( 5, b&#39;row &#39;, 0.15804906, b&#39;cdl&#39;) ( 4, b&#39;row &#39;, 0.14540956, b&#39;cdl&#39;)
- ( 3, b&#39;row &#39;, 0.74226293, b&#39;cdl&#39;) ( 2, b&#39;row &#39;, 0.45089629, b&#39;cdl&#39;)
- ( 1, b&#39;row &#39;, 0.1402308 , b&#39;cdl&#39;) ( 0, b&#39;row &#39;, 0.84306103, b&#39;cdl&#39;)]
+[(99, b&#39;row &#39;, 0.43356212, b&#39;cdl&#39;) (98, b&#39;row &#39;, 0.0143454 , b&#39;cdl&#39;)
+ (97, b&#39;row &#39;, 0.57814345, b&#39;cdl&#39;) (96, b&#39;row &#39;, 0.57642461, b&#39;cdl&#39;)
+ (95, b&#39;row &#39;, 0.77114323, b&#39;cdl&#39;) (94, b&#39;row &#39;, 0.27128051, b&#39;cdl&#39;)
+ (93, b&#39;row &#39;, 0.87193662, b&#39;cdl&#39;) (92, b&#39;row &#39;, 0.83072194, b&#39;cdl&#39;)
+ (91, b&#39;row &#39;, 0.37220143, b&#39;cdl&#39;) (90, b&#39;row &#39;, 0.14508202, b&#39;cdl&#39;)
+ (89, b&#39;row &#39;, 0.35463534, b&#39;cdl&#39;) (88, b&#39;row &#39;, 0.05686485, b&#39;cdl&#39;)
+ (87, b&#39;row &#39;, 0.40586884, b&#39;cdl&#39;) (86, b&#39;row &#39;, 0.71234365, b&#39;cdl&#39;)
+ (85, b&#39;row &#39;, 0.46533345, b&#39;cdl&#39;) (84, b&#39;row &#39;, 0.42199659, b&#39;cdl&#39;)
+ (83, b&#39;row &#39;, 0.8892947 , b&#39;cdl&#39;) (82, b&#39;row &#39;, 0.57246054, b&#39;cdl&#39;)
+ (81, b&#39;row &#39;, 0.04776339, b&#39;cdl&#39;) (80, b&#39;row &#39;, 0.70238384, b&#39;cdl&#39;)
+ (79, b&#39;row &#39;, 0.70096764, b&#39;cdl&#39;) (78, b&#39;row &#39;, 0.90305633, b&#39;cdl&#39;)
+ (77, b&#39;row &#39;, 0.70162318, b&#39;cdl&#39;) (76, b&#39;row &#39;, 0.64167485, b&#39;cdl&#39;)
+ (75, b&#39;row &#39;, 0.66399186, b&#39;cdl&#39;) (74, b&#39;row &#39;, 0.09811376, b&#39;cdl&#39;)
+ (73, b&#39;row &#39;, 0.75466263, b&#39;cdl&#39;) (72, b&#39;row &#39;, 0.99759179, b&#39;cdl&#39;)
+ (71, b&#39;row &#39;, 0.90496771, b&#39;cdl&#39;) (70, b&#39;row &#39;, 0.55567386, b&#39;cdl&#39;)
+ (69, b&#39;row &#39;, 0.08002553, b&#39;cdl&#39;) (68, b&#39;row &#39;, 0.70235962, b&#39;cdl&#39;)
+ (67, b&#39;row &#39;, 0.95281273, b&#39;cdl&#39;) (66, b&#39;row &#39;, 0.83716482, b&#39;cdl&#39;)
+ (65, b&#39;row &#39;, 0.49425869, b&#39;cdl&#39;) (64, b&#39;row &#39;, 0.60425282, b&#39;cdl&#39;)
+ (63, b&#39;row &#39;, 0.08806583, b&#39;cdl&#39;) (62, b&#39;row &#39;, 0.61696244, b&#39;cdl&#39;)
+ (61, b&#39;row &#39;, 0.38294868, b&#39;cdl&#39;) (60, b&#39;row &#39;, 0.04431771, b&#39;cdl&#39;)
+ (59, b&#39;row &#39;, 0.14782866, b&#39;cdl&#39;) (58, b&#39;row &#39;, 0.38174996, b&#39;cdl&#39;)
+ (57, b&#39;row &#39;, 0.05896747, b&#39;cdl&#39;) (56, b&#39;row &#39;, 0.92834487, b&#39;cdl&#39;)
+ (55, b&#39;row &#39;, 0.96233682, b&#39;cdl&#39;) (54, b&#39;row &#39;, 0.52229516, b&#39;cdl&#39;)
+ (53, b&#39;row &#39;, 0.53155015, b&#39;cdl&#39;) (52, b&#39;row &#39;, 0.64078412, b&#39;cdl&#39;)
+ (51, b&#39;row &#39;, 0.5938242 , b&#39;cdl&#39;) (50, b&#39;row &#39;, 0.17633463, b&#39;cdl&#39;)
+ (49, b&#39;row &#39;, 0.10987374, b&#39;cdl&#39;) (48, b&#39;row &#39;, 0.42566729, b&#39;cdl&#39;)
+ (47, b&#39;row &#39;, 0.88865082, b&#39;cdl&#39;) (46, b&#39;row &#39;, 0.49982893, b&#39;cdl&#39;)
+ (45, b&#39;row &#39;, 0.57240331, b&#39;cdl&#39;) (44, b&#39;row &#39;, 0.63025321, b&#39;cdl&#39;)
+ (43, b&#39;row &#39;, 0.58059435, b&#39;cdl&#39;) (42, b&#39;row &#39;, 0.12704537, b&#39;cdl&#39;)
+ (41, b&#39;row &#39;, 0.4517918 , b&#39;cdl&#39;) (40, b&#39;row &#39;, 0.63124847, b&#39;cdl&#39;)
+ (39, b&#39;row &#39;, 0.5558857 , b&#39;cdl&#39;) (38, b&#39;row &#39;, 0.90909098, b&#39;cdl&#39;)
+ (37, b&#39;row &#39;, 0.29102822, b&#39;cdl&#39;) (36, b&#39;row &#39;, 0.22678631, b&#39;cdl&#39;)
+ (35, b&#39;row &#39;, 0.72747649, b&#39;cdl&#39;) (34, b&#39;row &#39;, 0.73076431, b&#39;cdl&#39;)
+ (33, b&#39;row &#39;, 0.30894494, b&#39;cdl&#39;) (32, b&#39;row &#39;, 0.10702945, b&#39;cdl&#39;)
+ (31, b&#39;row &#39;, 0.6597462 , b&#39;cdl&#39;) (30, b&#39;row &#39;, 0.34162192, b&#39;cdl&#39;)
+ (29, b&#39;row &#39;, 0.38687322, b&#39;cdl&#39;) (28, b&#39;row &#39;, 0.11528139, b&#39;cdl&#39;)
+ (27, b&#39;row &#39;, 0.05789245, b&#39;cdl&#39;) (26, b&#39;row &#39;, 0.43015452, b&#39;cdl&#39;)
+ (25, b&#39;row &#39;, 0.60201193, b&#39;cdl&#39;) (24, b&#39;row &#39;, 0.77444989, b&#39;cdl&#39;)
+ (23, b&#39;row &#39;, 0.50338754, b&#39;cdl&#39;) (22, b&#39;row &#39;, 0.06510132, b&#39;cdl&#39;)
+ (21, b&#39;row &#39;, 0.52558749, b&#39;cdl&#39;) (20, b&#39;row &#39;, 0.581282  , b&#39;cdl&#39;)
+ (19, b&#39;row &#39;, 0.63983289, b&#39;cdl&#39;) (18, b&#39;row &#39;, 0.10308608, b&#39;cdl&#39;)
+ (17, b&#39;row &#39;, 0.9425765 , b&#39;cdl&#39;) (16, b&#39;row &#39;, 0.12069008, b&#39;cdl&#39;)
+ (15, b&#39;row &#39;, 0.24867806, b&#39;cdl&#39;) (14, b&#39;row &#39;, 0.40371593, b&#39;cdl&#39;)
+ (13, b&#39;row &#39;, 0.51896702, b&#39;cdl&#39;) (12, b&#39;row &#39;, 0.68946205, b&#39;cdl&#39;)
+ (11, b&#39;row &#39;, 0.33198945, b&#39;cdl&#39;) (10, b&#39;row &#39;, 0.84982159, b&#39;cdl&#39;)
+ ( 9, b&#39;row &#39;, 0.66968307, b&#39;cdl&#39;) ( 8, b&#39;row &#39;, 0.66324911, b&#39;cdl&#39;)
+ ( 7, b&#39;row &#39;, 0.52041241, b&#39;cdl&#39;) ( 6, b&#39;row &#39;, 0.07457111, b&#39;cdl&#39;)
+ ( 5, b&#39;row &#39;, 0.89001889, b&#39;cdl&#39;) ( 4, b&#39;row &#39;, 0.90752601, b&#39;cdl&#39;)
+ ( 3, b&#39;row &#39;, 0.90797612, b&#39;cdl&#39;) ( 2, b&#39;row &#39;, 0.75736611, b&#39;cdl&#39;)
+ ( 1, b&#39;row &#39;, 0.16039015, b&#39;cdl&#39;) ( 0, b&#39;row &#39;, 0.18324053, b&#39;cdl&#39;)]
 </pre></div></div>
 </div>
 </section>
@@ -2758,7 +2759,7 @@ v_y &amp;= v_r\sin(\theta) + v_\theta\cos(\theta)
 
   <div role="contentinfo">
     <p>&#169; Copyright 2022-2026, USGS Python for Hydrology instructors.
-      <span class="lastupdated">Last updated on Aug 12, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 
